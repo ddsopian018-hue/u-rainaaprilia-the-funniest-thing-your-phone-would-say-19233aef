@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "You dropped me face-down on concrete to save your latte, so now I have a cracked screen, trust issues, and a front camera that only takes blurry revenge selfies.";
+  "You dropped me face-down on concrete to save your latte, so now I have a cracked screen, trust issues, and a front camera that only takes blurry revenge selfies of your double chin.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
